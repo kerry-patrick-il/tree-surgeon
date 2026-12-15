@@ -10,10 +10,11 @@ import * as ts from "typescript";
 export function getSourceTree(fileName: string) {
   const project = new Project();
   project.addSourceFileAtPath(fileName);
-  const sourceFile = project.createSourceFile(
-    "temp.ts",
-    ts.sys.readFile(fileName) || ""
-  );
+  const contents = ts.sys.readFile(fileName);
+  if (contents === undefined) {
+    throw new Error(`Unable to read source file: ${fileName}`);
+  }
+  const sourceFile = project.createSourceFile("temp.ts", contents);
   return sourceFile;
 }
 
