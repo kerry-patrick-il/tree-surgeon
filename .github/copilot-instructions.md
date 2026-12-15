@@ -2,7 +2,7 @@
 
 ## Pull request review tier
 
-When reviewing a pull request, start your review summary with one line:
+Every time you review a pull request, including re-reviews, post a separate pull request comment (not part of the review body and not an inline comment) containing only this line:
 
 **Recommended tier: 1 (human review) | 2 (Copilot review) | 3 (self-review)**, followed by a one-sentence reason.
 

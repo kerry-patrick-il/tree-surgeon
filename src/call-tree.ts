@@ -7,7 +7,7 @@ import {
 
 const fileName = process.argv[2];
 if (!fileName) {
-  console.error("Please provide a filename as an argument.");
+  console.error("Usage: call-tree <file>. Please provide a file name to analyze.");
   process.exit(1);
 }
 const sourceFile = getSourceTree(fileName);
