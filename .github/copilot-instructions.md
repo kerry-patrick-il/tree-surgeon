@@ -2,11 +2,9 @@
 
 ## Pull request review tier
 
-When reviewing a pull request, begin the one-sentence assessment that follows the review's headline verdict with the recommended tier, in this form:
+Every time you review a pull request, including re-reviews, post a separate pull request comment (not part of the review body and not an inline comment) containing only this line:
 
-**Tier 1 (human review) | Tier 2 (Copilot review) | Tier 3 (self-review):** followed by the rest of the assessment.
-
-For example: "**Tier 2 (Copilot review):** The change is a contained, well-tested edge-case fix." Do not move the tier into the "What changed in this PR" section.
+**Recommended tier: 1 (human review) | 2 (Copilot review) | 3 (self-review)**, followed by a one-sentence reason.
 
 Check the tiers in order and recommend the first one that matches any part of the change.
 
